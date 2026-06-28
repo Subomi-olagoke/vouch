@@ -1,0 +1,8 @@
+/target
+**/__pycache__/
+*.pyc
+.venv/
+# secrets — NEVER commit (public repo + gitleaks)
+keys/
+*.pem
+.env
